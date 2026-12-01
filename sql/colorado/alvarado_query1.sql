@@ -1,7 +1,6 @@
 -- Question: Which populated place polygons (places_a) represent cities or towns
 -- so we can extract their boundary geometries for regional mapping and overlay analysis?
 
-
 -- Query 1: Populated Place Polygons
 -- Purpose: Extract city and town boundaries from populated place polygons
 

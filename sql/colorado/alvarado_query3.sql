@@ -1,3 +1,5 @@
+-- Question: Which cities or towns have the highest count of nearby hospitals and clinics within 1,000 meters?
+
 -- Query 3: Populated Places Near Healthcare Facilities
 -- Purpose: Identify cities and towns with high proximity to hospitals and clinics
 

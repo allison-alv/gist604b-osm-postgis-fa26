@@ -1,3 +1,5 @@
+-- Question: How many kilometers of railway are located within each county?
+
 -- Query 2: Railway Length by County
 -- Purpose: Calculate the total length of railways in each county
 
